@@ -12,6 +12,5 @@
       "id": "d5be",
       "title": "Mi segunda Nota"
     }
-  ],
-  "$schema": "./node_modules/json-server/schema.json"
+  ]
 }
